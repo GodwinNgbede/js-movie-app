@@ -6,13 +6,13 @@
 body {
   margin: 0;
   padding: 0;
-  background-color: #1a1a1a;
 }
 
 .container {
   width: 100%;
   margin: 0;
   padding: 0;
+  background-color: #1a1a1a;
 }
 .navbar {
   background-color: #000000;
@@ -20,7 +20,7 @@ body {
   display: flex;
   justify-content: space-evenly;
   align-items: center;
-  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.6);
 }
 
 .navbar-brand {
@@ -77,7 +77,6 @@ body {
 }
 /* .........MOVIE-CARD............... */
 .movie-card {
-  background-color: #1a1a1a;
   min-height: 100vh;
   margin: 0;
   padding: 0;
@@ -121,7 +120,26 @@ body {
 .search-btn:hover {
   background-color: #f40612;
 }
+.featured-content {
+  height: 50vh;
+}
 
+/* ...................DARK MODE.................. */
+.container.active {
+  background-color: white;
+}
+.navbar-brand.active,
+.navbar-links.active {
+  color: white;
+}
+.toggle.active {
+  background-color: rgb(66, 64, 64);
+}
+
+.toggle-ball.active {
+  background-color: white;
+  transform: translateX(-25px);
+}
 /* ..............RESPONSIVENESS.................. */
 @media (min-width: 768px) {
   .navbar {
