@@ -4,6 +4,11 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>JS MOVIE APP</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
@@ -11,10 +16,41 @@
       <nav class="navbar">
         <h1 class="navbar-brand">Movie App</h1>
         <ul class="navbar-links">
-          <li class="navbar-link">Home</li>
-          <li class="navbar-link">Favourites</li>
+          <li class="nav-link">Home</li>
+          <li class="nav-link">Series</li>
+          <li class="nav-link">Trending</li>
+          <li class="nav-link">Favourites</li>
         </ul>
+        <div class="toggle">
+          <i class="fa-solid fa-moon toggle-icon"></i>
+          <div class="toggle-ball"></div>
+          <i class="fa-solid fa-sun toggle-icon"></i>
+        </div>
       </nav>
+      <div class="movie-card">
+        <form action="#" id="movie-form">
+          <input type="text" placeholder="Search for movie...." class="search-input">
+          <button class="search-btn" type="submit">Search</button>
+        </form>
+      <div class="movie-poster">
+        <img
+          src="./thriller.jpeg"
+          alt="movie.title"
+        />
+        <div class="movie-overlay">
+          <button
+            class="favourite-btn"
+            <!-- onClick={onFavourite} -->
+          >
+            🤍
+          </button>
+        </div>
+      </div>
+      <div class="movie-info">
+        <h3></h3>
+        <p></p>
+      </div>
+    </div>
     </div>
     <script src="index.js"></script>
   </body>
